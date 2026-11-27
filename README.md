@@ -44,7 +44,7 @@ Crafted according to the specified palette:
   2. *Mission-Critical Product Dashboards* (Getty, Care, Zylo, Roster at VSplash Tech Labs)
   3. *Third-Party APIs & Service Automation* (GoDaddy API Integration)
   4. *Full-Stack SPAs & Cloud Infrastructure* (React Native, Node.js, Neon PostgreSQL on Render)
-- 🚀 **Idea-Wise Project Showcase**: 7 verified projects with "The Idea & Concept", "Challenge & Solution", and live links.
+- 🚀 **Idea-Wise Project Showcase**: 9 verified projects with "The Idea & Concept", "Challenge & Solution", and live links.
 - 💻 **Interactive Developer Terminal (CLI)**: Authentic bash CLI drawer (`yogesh@developer:~$ `) with commands (`help`, `whoami`, `disciplines`, `projects`, `experience`, `skills`, `education`, `contact`, `resume`, `clock`, `theme`, `clear`).
 - 🕒 **Live Madurai Local Time Clock (IST)**: Real-time clock widget with contextual greetings.
 - 🔊 **Synthesized Web Audio Engine**: Interactive micro-sounds on clicks, tabs, and modals via Web Audio API.
@@ -77,6 +77,8 @@ Crafted according to the specified palette:
 
 | Project | Category / Type | Stack | Idea & Live URL |
 | :--- | :--- | :--- | :--- |
+| **AI - Document Assistance** | Python RAG & LLM | Python, RAG, LLMs, Vector Database, Embeddings | Intelligent document Q&A assistant with semantic retrieval and grounded citations. |
+| **AI - Resume Builder** | Python RAG & LLM | Python, LLMs, RAG, Embeddings, Prompt Engineering | Job-tailored resume authoring and ATS keyword alignment system. |
 | **Enterprise Web Portal** | Live Web Portal | Core PHP, Bootstrap 5, MySQL, ERP Workflows | Cloud ERP automating cleanroom audits. <br>🔗 [Live on Netlify](https://website-of-acs.netlify.app/) |
 | **Reports Module Website** | Reports Module | PHP, MySQL, Calculation Engine, PDF Export | Certified air velocity calculation engine. <br>🔗 [Live on Netlify](http://validationreportmodule.netlify.app) |
 | **World Travel Budget** | Travel Website | React.js, Bootstrap 5.3, Video UI, Netlify | Global travel destination & budget platform. <br>🔗 [Live on Netlify](https://worldtravelbudget.netlify.app/) |
@@ -100,7 +102,7 @@ Crafted according to the specified palette:
 ## 👤 Direct Contact Information
 
 - **Name**: Yogesh B
-- **Title**: Full Stack Architect & Software Engineer
+- **Title**: Full Stack Architect & Software Engineer | Python Full Stack Developer | MERN Stack Developer
 - **Phone**: [+91 8098621 639](tel:+918098621639)
 - **Email**: [yogesh0398@gmail.com](mailto:yogesh0398@gmail.com)
 - **LinkedIn**: [linkedin.com/in/yogesh-app-dev](http://linkedin.com/in/yogesh-app-dev)

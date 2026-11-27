@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="aiCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4B32"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+    <linearGradient id="aiHaloGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Neural Ring -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="url(#aiHaloGrad)" stroke-width="4" stroke-dasharray="10 8" opacity="0.85"/>
+  <!-- Corner Neural Nodes -->
+  <circle cx="64" cy="18" r="7" fill="url(#aiHaloGrad)"/>
+  <circle cx="110" cy="64" r="7" fill="url(#aiHaloGrad)"/>
+  <circle cx="64" cy="110" r="7" fill="url(#aiHaloGrad)"/>
+  <circle cx="18" cy="64" r="7" fill="url(#aiHaloGrad)"/>
+  <!-- Central LLM Spark -->
+  <path d="M64 28 C67 48, 80 61, 100 64 C80 67, 67 80, 64 100 C61 80, 48 67, 28 64 C48 61, 61 48, 64 28 Z" fill="url(#aiCoreGrad)"/>
+  <circle cx="64" cy="64" r="10" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="92" cy="36" r="5" fill="#FF4B32"/>
+  <circle cx="36" cy="92" r="5" fill="#38BDF8"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="ragDocGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="ragAccentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4B32"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="ragVecGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Document Card -->
+  <rect x="20" y="18" width="54" height="68" rx="10" fill="url(#ragDocGrad)" opacity="0.22" stroke="#38BDF8" stroke-width="4.5"/>
+  <line x1="32" y1="36" x2="62" y2="36" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="32" y1="50" x2="58" y2="50" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="32" y1="64" x2="50" y2="64" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+  <!-- Vector Retrieval Links -->
+  <path d="M68 42 L94 34" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M68 56 L94 64" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M68 70 L94 94" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Vector Nodes -->
+  <circle cx="98" cy="32" r="11" fill="url(#ragVecGrad)"/>
+  <circle cx="98" cy="64" r="11" fill="url(#ragAccentGrad)"/>
+  <circle cx="98" cy="96" r="11" fill="url(#ragDocGrad)"/>
+  <!-- Search Magnifier Core -->
+  <circle cx="52" cy="94" r="15" fill="#17191C" stroke="url(#ragAccentGrad)" stroke-width="5"/>
+  <line x1="63" y1="105" x2="73" y2="115" stroke="url(#ragAccentGrad)" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

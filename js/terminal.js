@@ -169,7 +169,7 @@ class InteractiveTerminal {
   <div><span class="term-coral">disciplines</span>  - Inspect core engineering disciplines & ideas</div>
   <div><span class="term-coral">whoami</span>       - High-level bio and commercial credentials</div>
   <div><span class="term-coral">experience</span>   - Commercial tenure at VSplash Tech Labs & Air Calibre</div>
-  <div><span class="term-coral">projects</span>     - List of 7 live deployments & key engineering feats</div>
+  <div><span class="term-coral">projects</span>     - List of 9 featured projects & live deployments</div>
   <div><span class="term-coral">skills</span>       - Technical competencies & architecture stack</div>
   <div><span class="term-coral">education</span>    - Academic foundation (B.E. ECE 2019)</div>
   <div><span class="term-coral">clock</span>        - Current Madurai IST time & availability</div>
@@ -184,9 +184,10 @@ class InteractiveTerminal {
   cmdWhoami() {
     return `
 <strong>Yogesh B</strong> — Full Stack Developer & Software Engineer
+• <strong>Roles:</strong> Full Stack Architect, Software Engineer, Python Full Stack Developer, MERN Stack Developer
 • <strong>Experience:</strong> 5+ Years of verified commercial engineering
 • <strong>Companies:</strong> VSplash Tech Labs Private Ltd. (Remote) & Air Calibre Systems (Chennai)
-• <strong>Specialization:</strong> Enterprise ERP Portals, GoDaddy Automation, React/TypeScript SPAs, REST APIs
+• <strong>Specialization:</strong> Enterprise ERP Portals, Python RAG &amp; LLM Systems, GoDaddy Automation, React/TypeScript SPAs, REST APIs
 • <strong>Base:</strong> Madurai, Tamil Nadu, India (Available for Worldwide Remote & On-Site Roles)
 `;
   }
@@ -194,10 +195,11 @@ class InteractiveTerminal {
   cmdDisciplines() {
     return `
 <span class="term-coral">Idea-Wise Core Disciplines:</span>
-1. <strong>Enterprise ERP & Cleanroom Compliance</strong> — Calculation engine & audit automation web portal.
-2. <strong>Product Dashboards & SaaS Scaling</strong> — Getty, Care, Zylo, Roster dashboards at VSplash Tech Labs.
-3. <strong>Third-Party API Automation</strong> — GoDaddy domain & service lifecycle provisioning with CRM queues.
-4. <strong>Cross-Platform SPAs & Serverless SQL</strong> — React Native, Node.js, Neon PostgreSQL on Render.
+1. <strong>Python RAG &amp; LLM Engineering</strong> — AI - Document Assistance &amp; AI - Resume Builder with vector retrieval.
+2. <strong>Enterprise ERP &amp; Cleanroom Compliance</strong> — Calculation engine &amp; audit automation web portal.
+3. <strong>Product Dashboards &amp; SaaS Scaling</strong> — Getty, Care, Zylo, Roster dashboards at VSplash Tech Labs.
+4. <strong>Third-Party API Automation</strong> — GoDaddy domain &amp; service lifecycle provisioning with CRM queues.
+5. <strong>Cross-Platform SPAs &amp; Serverless SQL</strong> — React Native, Node.js, Neon PostgreSQL on Render.
 `;
   }
 
@@ -221,24 +223,27 @@ class InteractiveTerminal {
 
   cmdProjects() {
     return `
-<span class="term-coral">Key Projects & Live Deployments:</span>
+<span class="term-coral">Key Projects &amp; Live Deployments:</span>
+• <strong>AI - Document Assistance</strong> - Python, RAG, LLMs, Vector Database, Embeddings
+• <strong>AI - Resume Builder</strong> - Python, RAG, LLMs, Prompt Engineering, ATS Optimization
 • <strong>Food Delivery Application</strong> - <a href="https://food-delivery-app-1-ufhh.onrender.com/#/home" target="_blank" class="term-link">food-delivery-app-1-ufhh.onrender.com</a>
 • <strong>World Travel Budget</strong> - <a href="https://worldtravelbudget.netlify.app/" target="_blank" class="term-link">worldtravelbudget.netlify.app</a>
 • <strong>Enterprise Web Portal</strong> - <a href="https://website-of-acs.netlify.app/" target="_blank" class="term-link">website-of-acs.netlify.app</a>
 • <strong>Reports Module Website</strong> - <a href="http://validationreportmodule.netlify.app" target="_blank" class="term-link">validationreportmodule.netlify.app</a>
 • <strong>Explore Madurai Tourism</strong> - <a href="http://exploremadurai.netlify.app" target="_blank" class="term-link">exploremadurai.netlify.app</a>
 • <strong>IMDb Movie Discovery Hub</strong> - React.js, RapidAPI, Tailwind CSS
-• <strong>Food Ordering & Culinary Web App</strong> - React.js, Redux, Tailwind CSS
+• <strong>Food Ordering &amp; Culinary Web App</strong> - React.js, Redux, Tailwind CSS
 `;
   }
 
   cmdSkills() {
     return `
 <span class="term-coral">Technical Stack Matrix:</span>
+• <strong>AI, RAG &amp; LLMs:</strong> Python, RAG Pipelines, Large Language Models (LLMs), Vector Databases, Embeddings, Prompt Engineering
 • <strong>Frontend:</strong> React.js, Redux Toolkit, React Native, TypeScript, JavaScript ES6+, Tailwind CSS, Bootstrap 5
 • <strong>Backend:</strong> Node.js, Express.js, Laravel, Core PHP, Doctrine ORM, Python
-• <strong>Databases:</strong> MySQL, MongoDB, PostgreSQL (Neon Serverless)
-• <strong>Cloud & APIs:</strong> RESTful APIs, WebSockets, GoDaddy APIs, AWS EC2, Docker, Postman, Git
+• <strong>Databases:</strong> MySQL, MongoDB, PostgreSQL (Neon Serverless), Vector Stores
+• <strong>Cloud &amp; APIs:</strong> RESTful APIs, WebSockets, GoDaddy APIs, AWS EC2, Docker, Postman, Git
 `;
   }
 

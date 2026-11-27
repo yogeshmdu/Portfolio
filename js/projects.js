@@ -5,6 +5,54 @@
 
 const portfolioProjects = [
   {
+    id: 'ai-document-assistance',
+    title: 'AI - Document Assistance',
+    company: 'Python RAG & LLM',
+    category: 'ai',
+    categoryLabel: 'Python • RAG & LLM',
+    tagline: 'Intelligent document Q&A and semantic retrieval assistant built with Python, RAG pipelines & LLMs',
+    image: 'assets/images/project-ai-doc-assistant.jpg',
+    liveUrl: null,
+    githubUrl: null,
+    tags: ['Python', 'RAG', 'LLMs', 'Vector Database', 'Embeddings', 'Prompt Engineering'],
+    idea: 'An AI-powered document intelligence assistant leveraging Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs) to ingest unstructured documents and answer natural-language queries with grounded source context.',
+    problem: 'Searching through lengthy PDFs, technical documentation, and policy files manually is time-consuming, while standalone LLMs lack access to private documents and risk generating unverified answers.',
+    solution: 'Engineered a Python-based RAG pipeline combining document parsing, semantic text chunking, dense vector embeddings, and similarity search to retrieve relevant passages and ground LLM responses.',
+    impact: 'Enables fast natural-language Q&A, multi-document summarization, and source-grounded answers directly from custom document repositories.',
+    features: [
+      'Multi-document ingestion pipeline with automated text extraction and smart chunking',
+      'Dense vector embedding generation and semantic top-k similarity retrieval (RAG)',
+      'Context-grounded LLM response synthesis with reduced hallucinations',
+      'Source passage attribution for verifiable, transparent answers',
+      'Conversational query workflow with structured prompt engineering'
+    ],
+    architecture: 'Python orchestration layer, document loaders & recursive text splitters, vector embeddings & semantic vector store retrieval, and LLM inference with RAG context injection.'
+  },
+  {
+    id: 'ai-resume-builder',
+    title: 'AI - Resume Builder',
+    company: 'Python RAG & LLM',
+    category: 'ai',
+    categoryLabel: 'Python • RAG & LLM',
+    tagline: 'LLM & RAG-powered resume tailoring, ATS alignment, and structured content generation system',
+    image: 'assets/images/project-ai-resume-builder.jpg',
+    liveUrl: null,
+    githubUrl: null,
+    tags: ['Python', 'LLMs', 'RAG', 'Embeddings', 'Prompt Engineering', 'ATS Optimization'],
+    idea: 'An intelligent resume builder powered by Python, RAG, and LLMs that analyzes target job descriptions, retrieves relevant candidate experience, and generates tailored, ATS-aligned resume content.',
+    problem: 'Manually customizing resumes for each job description is repetitive and makes it easy to miss critical role keywords, impact framing, and ATS alignment.',
+    solution: 'Built a Python RAG and LLM workflow that indexes candidate skills and project history, semantically matches them against target job requirements, and synthesizes role-tailored summaries and achievement bullets.',
+    impact: 'Accelerates role-specific resume tailoring with automated keyword gap detection, semantic matching, and structured resume section generation.',
+    features: [
+      'Job description analysis and semantic skill-to-profile matching via embeddings',
+      'RAG-based retrieval of the most relevant projects and experience highlights',
+      'LLM-assisted rewriting of impact-oriented bullet points and tailored summaries',
+      'ATS keyword alignment and skill-gap identification',
+      'Structured resume content generation ready for clean export'
+    ],
+    architecture: 'Python NLP & RAG retrieval pipeline, embedding-based job-description matching, structured LLM prompt templates, and modular resume section synthesis.'
+  },
+  {
     id: 'food-delivery-app',
     title: 'Food Delivery Application — Madurai Syead Meats',
     company: 'Madurai Syead Meats',

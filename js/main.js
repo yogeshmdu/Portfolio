@@ -16,6 +16,9 @@ class PortfolioApp {
 
     this.typewriterPhrases = [
       'Full-Stack Architect',
+      'Python Full Stack Developer',
+      'MERN Stack Developer',
+      'Python, RAG & LLM Systems',
       'Software Engineer (5+ Yrs)',
       'Enterprise ERP Portals',
       'React.js & Node.js SPAs',
@@ -640,7 +643,8 @@ class PortfolioApp {
 
         const cat = btn.getAttribute('data-category');
         skillCards.forEach(card => {
-          if (cat === 'all' || card.getAttribute('data-category') === cat) {
+          const cardCategories = (card.getAttribute('data-category') || '').split(/\s+/);
+          if (cat === 'all' || cardCategories.includes(cat)) {
             card.style.display = 'block';
           } else {
             card.style.display = 'none';
